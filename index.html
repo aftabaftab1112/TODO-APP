@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aftab Todo App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="./STYLE/STYLE.CSS">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <i class="fas fa-tasks"></i>
+            <h1>Beautiful Todo</h1>
+        </header>
+
+        <div class="input-area">
+            <input type="text" id="inputBox" placeholder="What's on your mind today?" autofocus>
+            <button id="addBtn">
+                <i class="fas fa-plus"></i> Add
+            </button>
+        </div>
+
+        <div class="todo-list" id="todoList">
+            <div class="empty">
+                <i class="fas fa-clipboard-list"></i>
+                No tasks yet! Add one above
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
